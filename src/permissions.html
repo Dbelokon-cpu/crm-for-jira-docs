@@ -1,17 +1,37 @@
-<!--meta {"title": "Permissions and access", "desc": "Who can do what in the app, and which Jira permissions the app itself asks for."} -->
+<!--meta {"title": "Permissions and access", "desc": "Roles and permissions: who can see and change what in the app, and which Jira permissions the app itself asks for."} -->
 <h2>Who can do what</h2>
-<p>The app has <strong>no roles of its own</strong>. Anyone who can open the app can see and change every record in it: there is no private lead, deal or contact. Treat access to the app as access to your whole customer list.</p>
+<p>Every person has one <strong>role</strong>, and the role decides which sections they see and what they can change. Roles are managed in <a href="settings.html#users-and-roles">Settings → Users and roles</a> by anyone whose role includes <strong>Users and roles</strong>.</p>
+<p>Three roles are built in:</p>
 <div class="tablewrap"><table>
-  <tr><th>Action</th><th>Any user of the app</th><th>Jira administrator</th></tr>
-  <tr><td>View records, reports and the audit trail</td><td>Yes</td><td>Yes</td></tr>
-  <tr><td>Create, edit, delete and merge records</td><td>Yes</td><td>Yes</td></tr>
-  <tr><td>Import, export, bulk actions</td><td>Yes</td><td>Yes</td></tr>
-  <tr><td>Save your own views</td><td>Yes</td><td>Yes</td></tr>
-  <tr><td>Change <a href="settings.html">Settings</a> (currency, stale threshold, deal stages, custom fields)</td><td>No</td><td>Yes</td></tr>
-  <tr><td>Load sample data, Delete all data</td><td>No</td><td>Yes</td></tr>
+  <tr><th>Role</th><th>What it allows</th></tr>
+  <tr><td><strong>Administrator</strong></td><td>Everything: every section, every setting, roles, sample data and Delete all data. It can't be changed.</td></tr>
+  <tr><td><strong>User</strong></td><td>View, create and edit leads, deals, contacts, companies, products and tasks; delete tasks; Dashboard, Reports and the activity feed. No deleting other records and no settings.</td></tr>
+  <tr><td><strong>Viewer</strong></td><td>Sees every section, the Dashboard, Reports and the activity feed, and changes nothing.</td></tr>
 </table></div>
-<p><strong>Owner</strong> and <strong>assignee</strong> are labels that say who is responsible. They do not restrict who can edit the record.</p>
+<p><strong>Jira administrators are always Administrators</strong>, whatever role they are given, so the site's own admins can't be locked out. Everyone else has the <strong>default role</strong> (User, unless changed) until given another.</p>
+
+<h3 id="custom-roles">Custom roles</h3>
+<p>Create a role, or duplicate one, and tick what it allows:</p>
+<ul>
+  <li><strong>Leads, Deals, Contacts, Companies, Products, Tasks</strong>: View, Create, Edit and Delete. Create, Edit or Delete always comes with View. A section without View disappears from the menu.</li>
+  <li><strong>Dashboard and reports</strong> and <strong>Activity feed</strong>: on or off. They gather records from every section, so a role that has them sees record names there even from sections it can't open.</li>
+  <li><strong>Settings</strong>: General settings, Deal stages, Custom fields, and Users and roles, each on or off. A role with Users and roles can change who can do what, its own role included.</li>
+</ul>
+<p>What a grant covers:</p>
+<div class="tablewrap"><table>
+  <tr><th>Grant</th><th>Covers</th></tr>
+  <tr><td>View</td><td>The section in the menu, its records in tables, boards, cards and record pickers, and in the panel on work items; export to CSV.</td></tr>
+  <tr><td>Create</td><td>New records, Clone, CSV import, the + on a board. Converting a lead needs Create on deals, and on companies and contacts when it makes new ones.</td></tr>
+  <tr><td>Edit</td><td>Changing fields, stage or status (and dragging on a board), notes, products on a deal or lead, linking work items, bulk edit.</td></tr>
+  <tr><td>Delete</td><td>Deleting records, one or many. Merging needs Edit and Delete.</td></tr>
+</table></div>
+<p>The app checks the role on its server for every action, so what a role doesn't allow is refused even outside the app's screens. <a href="automation.html">Automation</a> steps run with the role of the person on the rule's connection.</p>
+<p><strong>Owner</strong> and <strong>assignee</strong> are labels that say who is responsible. They don't limit who can edit a record.</p>
 <p>Who can open the app at all is controlled by Jira: the Apps menu entry is available to people who can use Jira on the site.</p>
+
+<h3 id="jira-fields">CRM data on work items</h3>
+<p>A work item linked to CRM records carries read-only <a href="jql.html">Dealtrail fields</a>: the deal's name, stage, amount, close date, company and owner, and the like for leads, contacts, companies and products. <strong>Jira shows these fields to everyone who can see the work item</strong>, and they can be found with JQL. CRM roles don't apply to them, because Jira keeps one value of a field for everyone. If a work item is visible to people who shouldn't see deal amounts, don't link deals to it, or keep it in a project they can't browse.</p>
+<p>The CRM panel on a work item follows roles: it lists only the record types the viewer's role can see, and says how many more are linked.</p>
 
 <h2>What the app asks of Jira</h2>
 <p>Installing the app asks a Jira administrator to approve five permissions:</p>
@@ -23,5 +43,5 @@
   <tr><td><code>read:jira-user</code></td><td>Showing people's names and searching for people in the owner and assignee pickers.</td></tr>
   <tr><td><code>report:personal-data</code></td><td>Reporting the Atlassian account ids it holds, so that it can remove closed accounts. See the <a href="privacy.html#personal-data">privacy policy</a>.</td></tr>
 </table></div>
-<p>The app never creates, transitions or comments on a work item. Every Jira lookup is made as the signed-in user, so it sees only what that person can see. The one exception is writing the app's own CRM fields, which Jira lets only the app itself do.</p>
+<p>The app never transitions or comments on a work item, and creates one only when you click <strong>Create work item</strong> on a record, as you. Every Jira lookup is made as the signed-in user, so it sees only what that person can see. The exception is writing the app's own CRM fields, which Jira lets only the app itself do.</p>
 <p><a href="automation.html">Automation</a> steps run as the person on the rule's connection, with that person's Jira permissions for checking the work item.</p>

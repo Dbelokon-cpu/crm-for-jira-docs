@@ -5,13 +5,13 @@
   <dt>Does the app change anything in Jira?</dt>
   <dd>Only its own read-only <a href="jql.html">CRM fields</a> on work items linked to a record, so that JQL can find them. It never creates, transitions or comments on a work item, and it changes no other field.</dd>
   <dt>Can I see only my own records?</dt>
-  <dd>You can <em>filter</em> to yours with My Leads, My Deals and the like, but the app has no per-record privacy. Everyone who can open it sees everything. See <a href="permissions.html">Permissions and access</a>.</dd>
+  <dd>You can <em>filter</em> to yours with My Leads, My Deals and the like. Roles decide which <em>sections</em> a person sees and what they can change there, but not individual records: whoever can view deals sees every deal. See <a href="permissions.html">Permissions and access</a>.</dd>
   <dt>Can I add my own stages or have more than one pipeline?</dt>
-  <dd>A Jira administrator can rename, add and remove stages, up to 12 before Won and Lost. There is one pipeline per site. See <a href="settings.html#deal-stages">Settings</a>.</dd>
+  <dd>An Administrator, or anyone whose role includes Deal stages, can rename, add and remove stages, up to 12 before Won and Lost. There is one pipeline per site. See <a href="settings.html#deal-stages">Settings</a>.</dd>
   <dt>Can I drag deals between columns?</dt>
   <dd>Yes. Drag a card to another column on the board. Won and Lost ask for a reason first.</dd>
   <dt>Can I add my own fields?</dt>
-  <dd>Yes. A Jira administrator can add text, number, date and dropdown fields to contacts, companies, deals and leads. See <a href="custom-fields.html">Custom fields</a>.</dd>
+  <dd>Yes. An Administrator, or anyone whose role includes Custom fields, can add text, number, date and dropdown fields to contacts, companies, deals and leads. See <a href="custom-fields.html">Custom fields</a>.</dd>
   <dt>Can I see the customer from a Jira work item?</dt>
   <dd>Yes. Every work item has a <a href="jira.html#the-crm-panel">CRM panel</a> showing its linked records.</dd>
   <dt>Can I search work items by deal or customer?</dt>

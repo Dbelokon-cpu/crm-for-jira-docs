@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Settings · CRM documentation</title>
-<meta name="description" content="The currency, the stale-deal threshold, your deal stages, custom fields and the data tools.">
+<meta name="description" content="The currency, the stale-deal threshold, your deal stages, custom fields, users and roles, and the data tools.">
 <link rel="canonical" href="https://crm.vudia.site/settings.html">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-HLG2699H0J"></script>
 <script>
@@ -79,8 +79,8 @@ gtag('config', 'G-HLG2699H0J');
   <main id="content">
     <div class="crumb"><a href="index.html">Docs</a> / Guides</div>
     <h1>Settings</h1>
-    <p class="subtitle">The currency, the stale-deal threshold, your deal stages, custom fields and the data tools.</p>
-    <p>Settings has four tabs: <strong>General</strong>, <strong>Deal stages</strong>, <strong>Custom fields</strong> and <strong>Data</strong>. Settings apply to everyone on the Jira site, so only a <strong>Jira administrator</strong> can change them; see <a href="permissions.html">Permissions and access</a>.</p>
+    <p class="subtitle">The currency, the stale-deal threshold, your deal stages, custom fields, users and roles, and the data tools.</p>
+    <p>Settings has up to five tabs: <strong>General</strong>, <strong>Deal stages</strong>, <strong>Custom fields</strong>, <strong>Users and roles</strong> and <strong>Data</strong>. Settings apply to everyone on the Jira site, so each tab is shown only to people whose <a href="permissions.html">role</a> may change it; Administrators see them all.</p>
 
     <h2 id="workspace-settings">Workspace settings<a class="h-anchor" href="#workspace-settings" aria-label="Link to this section">#</a></h2>
     <p>On the <strong>General</strong> tab:</p>
@@ -93,7 +93,7 @@ gtag('config', 'G-HLG2699H0J');
     <p>Press <strong>Save</strong> after changing a setting.</p>
 
     <h2 id="deal-stages">Deal stages<a class="h-anchor" href="#deal-stages" aria-label="Link to this section">#</a></h2>
-    <p>On the <strong>Deal stages</strong> tab, a Jira administrator can change the stages a deal moves through before it is won or lost:</p>
+    <p>On the <strong>Deal stages</strong> tab you can change the stages a deal moves through before it is won or lost:</p>
     <ul>
       <li>Rename a stage, or change its order with the up and down arrows.</li>
       <li>Set each stage's win probability.</li>
@@ -105,13 +105,21 @@ gtag('config', 'G-HLG2699H0J');
     <h2 id="custom-fields">Custom fields<a class="h-anchor" href="#custom-fields" aria-label="Link to this section">#</a></h2>
     <p>On the <strong>Custom fields</strong> tab: fields of your own on contacts, companies, deals and leads, listed by record type. Use the arrows to reorder a field, the pencil to rename it or edit its options, and the bin to remove it; each change saves at once. See <a href="custom-fields.html">Custom fields</a>.</p>
 
+    <h2 id="users-and-roles">Users and roles<a class="h-anchor" href="#users-and-roles" aria-label="Link to this section">#</a></h2>
+    <p>On the <strong>Users and roles</strong> tab:</p>
+    <ul>
+      <li><strong>Roles</strong> lists Administrator, User, Viewer and your own roles, each with what it allows. Press <strong>Edit</strong> to tick what a role may view, create, edit and delete in each section, whether it sees the Dashboard, Reports and the activity feed, and which settings it may change. <strong>Create role</strong> starts an empty one; the copy icon duplicates a role; the bin deletes a role of your own, after you choose where its people move. Administrator can't be changed.</li>
+      <li><strong>People</strong> sets the role of <strong>Everyone else</strong> (User by default) and lists the people given another. Find a person, pick a role and press <strong>Add</strong>; change a role from its list, or press the cross to return someone to the default. You can't change your own role.</li>
+    </ul>
+    <p>Jira administrators are always Administrators. See <a href="permissions.html">Permissions and access</a> for what each grant covers.</p>
+
     <h2 id="data-administration">Data administration<a class="h-anchor" href="#data-administration" aria-label="Link to this section">#</a></h2>
-    <p>On the <strong>Data</strong> tab, for Jira administrators:</p>
+    <p>On the <strong>Data</strong> tab, for Administrators:</p>
     <div class="tablewrap"><table>
       <tr><th>Tool</th><th>What it does</th></tr>
       <tr><td>Export all data</td><td>All your records as one CSV text, for a backup or to move data into another tool.</td></tr>
       <tr><td>Load sample data</td><td>Adds a small example pipeline (companies, contacts, deals, leads, tasks and notes) so you can try every screen. It is added next to your own records, and loading it twice gives two copies.</td></tr>
-      <tr><td>Delete all data</td><td>Removes every record, note and history entry. Type DELETE to confirm. Settings are kept. <strong>This cannot be undone.</strong></td></tr>
+      <tr><td>Delete all data</td><td>Removes every record, note and history entry. Type DELETE to confirm. Settings and roles are kept. <strong>This cannot be undone.</strong></td></tr>
     </table></div>
 
     <h2 id="data-size">Data size<a class="h-anchor" href="#data-size" aria-label="Link to this section">#</a></h2>
@@ -128,6 +136,7 @@ gtag('config', 'G-HLG2699H0J');
     <a href="#workspace-settings">Workspace settings</a>
     <a href="#deal-stages">Deal stages</a>
     <a href="#custom-fields">Custom fields</a>
+    <a href="#users-and-roles">Users and roles</a>
     <a href="#data-administration">Data administration</a>
     <a href="#data-size">Data size</a>
     <a href="#audit-log">Audit log</a>

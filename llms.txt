@@ -27,7 +27,7 @@ Support: info@vudia.site
 - [Dashboard](https://crm.vudia.site/dashboard.html): Where sales stand at a glance: headline figures against the period before, the pipeline funnel, revenue by month, and the deals and tasks that come next.
 - [Reports](https://crm.vudia.site/reports.html): Seven ready-made reports, each a table with a Total row, a period where it has one, and CSV export.
 - [Activities](https://crm.vudia.site/activities.html): The audit trail: who created, changed, reassigned, converted, merged or deleted what, and when.
-- [Settings](https://crm.vudia.site/settings.html): The currency, the stale-deal threshold, your deal stages, custom fields and the data tools.
+- [Settings](https://crm.vudia.site/settings.html): The currency, the stale-deal threshold, your deal stages, custom fields, users and roles, and the data tools.
 - [Custom fields](https://crm.vudia.site/custom-fields.html): Add fields of your own to contacts, companies, deals and leads: text, number, date or dropdown.
 - [Linking to Jira and sharing records](https://crm.vudia.site/jira.html): Connect records to the Jira work items that deliver them, see the customer on the work item, and send a colleague straight to a record.
 - [Finding work items with JQL](https://crm.vudia.site/jql.html): Search Jira work items by deal stage, owner, lead status or company, and use the results in filters and boards.
@@ -36,7 +36,7 @@ Support: info@vudia.site
 ## Reference
 
 - [Limits and behaviour](https://crm.vudia.site/limits.html): Every limit and fixed behaviour in one place: sizes, formats and what happens at the edges.
-- [Permissions and access](https://crm.vudia.site/permissions.html): Who can do what in the app, and which Jira permissions the app itself asks for.
+- [Permissions and access](https://crm.vudia.site/permissions.html): Roles and permissions: who can see and change what in the app, and which Jira permissions the app itself asks for.
 - [Glossary](https://crm.vudia.site/glossary.html): The terms used across these docs and in the app, in one place.
 
 ## Help

@@ -13,7 +13,7 @@
     <section id="auth">
       <h2>Authentication and access control</h2>
       <p>There is no independent login system. Every request runs as the signed-in Jira user, authenticated by Forge through their existing Jira session. We never collect, transmit or store Atlassian usernames, passwords or API tokens.</p>
-      <p>Inside the app there are no roles: anyone who can open it can read and change every record (see <a href="permissions.html">Permissions and access</a>). The exceptions are workspace settings, Load Sample Data and Delete All Data, which the server only accepts from a user who holds Jira's site <code>ADMINISTER</code> permission, checked on every save. Access is bounded by the scopes declared in the manifest:</p>
+      <p>Inside the app every person has a role (Administrator, User, Viewer or a custom one) that sets what they may view, create, edit and delete in each section, and which settings they may change (see <a href="permissions.html">Permissions and access</a>). The server checks the role on every call, whatever the screen shows, and returns only what the role may view. A user with Jira's site <code>ADMINISTER</code> permission is always an Administrator. CRM data copied to the read-only fields on linked work items is visible to everyone who can see those work items, as Jira field values are not per user. Access is bounded by the scopes declared in the manifest:</p>
       <div class="scope-list">
         <div class="scope-item"><code>read:jira-work</code><span>check that a work item exists and read its summary and status</span></div>
         <div class="scope-item"><code>read:jira-user</code><span>show people's names, search users for the owner and assignee pickers</span></div>
