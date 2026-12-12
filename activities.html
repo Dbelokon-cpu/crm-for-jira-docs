@@ -82,15 +82,15 @@ gtag('config', 'G-HLG2699H0J');
     <p class="subtitle">The audit trail: who created, changed, reassigned, converted, merged or deleted what, and when.</p>
     <h2 id="what-is-logged">What is logged<a class="h-anchor" href="#what-is-logged" aria-label="Link to this section">#</a></h2>
     <p>Every change in the app writes one line to the audit trail: <strong>who</strong> did it, <strong>what</strong> they did, to <strong>which record</strong>, and <strong>when</strong>. Events are of these kinds: Created, Updated, Status changed, Reassigned, Note added, Converted, Merged and Deleted.</p>
-    <p>An edit lists the fields that changed, with before and after, for example <em>rating: Cold → Hot, amount: 8,000 → 12,000</em>. If many fields changed, the first few are shown with a count of the rest. A change to a field that points at another record, such as the company, is reported as <em>company changed</em>.</p>
+    <p>An edit lists the fields that changed, with before and after, for example <em>Rating: Cold → Hot, Amount: 8,000 → 12,000</em>. A field filled in for the first time reads <em>Title set to …</em>, and one emptied reads <em>Title cleared (was …)</em>. A deal's stage and a lead's or task's status show by name, for example <em>Stage: Discovery → Negotiation</em>. If many fields changed, the first few are shown with a count of the rest. A change to a field that points at another record, such as the company, is reported as <em>Company changed</em>.</p>
 
     <h2 id="where-to-see-it">Where to see it<a class="h-anchor" href="#where-to-see-it" aria-label="Link to this section">#</a></h2>
     <ul>
-      <li>The <strong>Activities</strong> section: everything, newest first. Search it, or filter by record type (Lead, Contact, Company, Deal, Product, Task) and by event type.</li>
+      <li>The <strong>Activities</strong> section: everything, newest first, grouped by day (<em>Today</em>, <em>Yesterday</em>, then the date). Each line says what happened, to which record, by whom and at what time; click the record's name to open it. Search it, or narrow it to one kind of change, one record type (Lead, Contact, Company, Deal, Product, Task) or, when several people work in the CRM, one person. It shows 25 changes at first; <strong>Show 25 more</strong> adds the next ones.</li>
       <li>A record's <a href="records.html#timeline-tab">Timeline tab</a>: only that record's history.</li>
       <li><strong>Last activity</strong> on a card and <strong>Recent Activity</strong> on the Dashboard.</li>
     </ul>
-    <p>Activities can be exported to CSV.</p>
+    <p><strong>Export CSV</strong> saves the changes that match your search and filters, with when, what, the record, the details and who.</p>
 
     <p>A step in a <a href="automation.html">Jira Automation</a> rule is recorded under the name of the person on the rule's connection.</p>
 
