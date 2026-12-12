@@ -81,14 +81,14 @@ gtag('config', 'G-HLG2699H0J');
     <h1>Deals</h1>
     <p class="subtitle">Create deals, move them through the pipeline on a board or in a table, attach products, and close them as won or lost.</p>
     <h2 id="add-a-deal">Add a deal<a class="h-anchor" href="#add-a-deal" aria-label="Link to this section">#</a></h2>
-    <p>Open <strong>Deals</strong> and press <strong>Create Deal</strong>, or <a href="leads.html#converting-a-lead">convert a lead</a>. Fields:</p>
+    <p>Open <strong>Deals</strong> and press <strong>Create deal</strong>, or <a href="leads.html#converting-a-lead">convert a lead</a>. Fields:</p>
     <div class="tablewrap"><table>
       <tr><th>Field</th><th>What it is for</th></tr>
       <tr><td>Name</td><td>Required.</td></tr>
       <tr><td>Amount</td><td>Zero or more, in the currency set in <a href="settings.html">Settings</a>. Once you attach products, the amount follows them.</td></tr>
       <tr><td>Stage</td><td>One of your <a href="pipeline.html">pipeline stages</a>.</td></tr>
       <tr><td>Close date</td><td>When you expect to close. Used by the forecast by month. A deal past its close date is flagged overdue.</td></tr>
-      <tr><td>Next step and its due date</td><td>What happens next. Deals with no next step can be found with the <em>No Next Step</em> filter.</td></tr>
+      <tr><td>Next step and its due date</td><td>What happens next. Deals with no next step can be found with the <em>No next step</em> figure.</td></tr>
       <tr><td>Type</td><td>New Business, Existing Business or Renewal.</td></tr>
       <tr><td>Win probability</td><td>Optional. Replaces the stage's default for this deal.</td></tr>
       <tr><td>Contact, company</td><td>Who you are selling to.</td></tr>
@@ -99,7 +99,9 @@ gtag('config', 'G-HLG2699H0J');
     <p>Dates are typed as <code>YYYY-MM-DD</code>, for example <code>2026-11-30</code>. The app has no date picker.</p>
 
     <h2 id="board-and-table">Board and table<a class="h-anchor" href="#board-and-table" aria-label="Link to this section">#</a></h2>
-    <p>Deals open as a <strong>Kanban</strong> board: one column per stage, with the number of deals and their total value at the top of each. Press <strong>Table view</strong> for a sortable list and <strong>Kanban view</strong> to go back. Stale deals carry a badge showing how many days they have sat in their stage.</p>
+    <p>The line under the title gives the number of open deals and their total value. The figures under it count open deals that need a hand: <strong>My deals</strong>, <strong>Overdue</strong> (the close date or the next step's date has passed), <strong>Stale</strong>, <strong>No next step</strong> and <strong>Unassigned</strong>. <strong>Show these</strong> under a figure narrows the board or table to those deals. Pipeline totals and trends are on the <a href="dashboard.html">Dashboard</a> and in <a href="reports.html">Reports</a>.</p>
+    <p><strong>Filters</strong> narrows by stage, type and owner, and can hide won and lost deals.</p>
+    <p>Deals open as a <strong>Kanban</strong> board: one column per stage, with the number of deals and their total value at the top of each. Press <strong>Table view</strong> for a sortable list and <strong>Kanban view</strong> to go back. Until you sort a column, the table lists open deals first in pipeline order, soonest close date first, then won and lost ones. <em>Type</em> and <em>Contact</em> start hidden; turn them on with <strong>Columns</strong>. Stale deals carry a badge showing how many days they have sat in their stage.</p>
     <p>To change a deal's stage, drag its card to another column, or use the stage selector on the card or in the table row. Dropping a card on Won or Lost asks for a reason first; if you cancel, the card stays where it was. Each column shows its first 25 cards and says how many more there are: use the table view or a filter to see them.</p>
 
     <h2 id="products-on-a-deal">Products on a deal<a class="h-anchor" href="#products-on-a-deal" aria-label="Link to this section">#</a></h2>
