@@ -32,7 +32,7 @@ NAV = [
     ("Concepts", [("pipeline", "Leads, deals and the pipeline"), ("records", "Records, notes and timeline")]),
     ("Guides", [
         ("leads", "Leads"), ("deals", "Deals"), ("contacts-companies", "Contacts and companies"),
-        ("products", "Products"), ("tasks", "Tasks"), ("finding", "Search, filters and saved views"),
+        ("products", "Products"), ("tasks", "Tasks"), ("finding", "Search and filters"),
         ("bulk-csv", "Bulk actions, import and export"), ("dashboard", "Dashboard"), ("reports", "Reports"),
         ("activities", "Activities"), ("settings", "Settings"), ("custom-fields", "Custom fields"),
         ("jira", "Linking to Jira and sharing records"), ("jql", "Finding work items with JQL"), ("automation", "Jira Automation"),

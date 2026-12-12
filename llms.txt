@@ -22,7 +22,7 @@ Support: info@vudia.site
 - [Contacts and companies](https://crm.vudia.site/contacts-companies.html): Keep the people and organisations you sell to, link them to each other, and merge duplicates.
 - [Products](https://crm.vudia.site/products.html): A catalogue of what you sell, with price, cost and margin, ready to attach to leads and deals.
 - [Tasks](https://crm.vudia.site/tasks.html): To-dos, calls, emails and meetings, with due dates and priorities, on their own list or on any record.
-- [Search, filters and saved views](https://crm.vudia.site/finding.html): Find a record in seconds, narrow a list to what matters today, and keep your favourite filters one click away.
+- [Search and filters](https://crm.vudia.site/finding.html): Find a record in seconds and narrow a list to what matters today.
 - [Bulk actions, import and export](https://crm.vudia.site/bulk-csv.html): Change many records at once, bring in existing data from a spreadsheet, and take data out.
 - [Dashboard](https://crm.vudia.site/dashboard.html): Where sales stand at a glance: headline figures against the period before, the pipeline funnel, revenue by month, and the deals and tasks that come next.
 - [Reports](https://crm.vudia.site/reports.html): Seven ready-made reports, each a table with a Total row, a period where it has one, and CSV export.
