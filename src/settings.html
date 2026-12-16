@@ -1,5 +1,5 @@
-<!--meta {"title": "Settings", "desc": "The currency, the stale-deal threshold, your deal stages, custom fields, users and roles, and the data tools."} -->
-<p>Settings has up to five tabs: <strong>General</strong>, <strong>Deal stages</strong>, <strong>Custom fields</strong>, <strong>Users and roles</strong> and <strong>Data</strong>. Settings apply to everyone on the Jira site, so each tab is shown only to people whose <a href="permissions.html">role</a> may change it; Administrators see them all.</p>
+<!--meta {"title": "Settings", "desc": "The currency, the stale-deal threshold, your deal stages, lead statuses and value lists, custom fields, users and roles, and the data tools."} -->
+<p>Settings has up to six tabs: <strong>General</strong>, <strong>Deals</strong>, <strong>Leads</strong> (shown while leads are in use), <strong>Custom fields</strong>, <strong>Users and roles</strong> and <strong>Data</strong>. Settings apply to everyone on the Jira site, so each tab is shown only to people whose <a href="permissions.html">role</a> may change it; Administrators see them all.</p>
 
 <h2 id="workspace-settings">Workspace settings</h2>
 <p>On the <strong>General</strong> tab:</p>
@@ -12,7 +12,7 @@
 <p>Press <strong>Save</strong> after changing a setting.</p>
 
 <h2 id="deal-stages">Deal stages</h2>
-<p>On the <strong>Deal stages</strong> tab you can change the stages a deal moves through before it is won or lost:</p>
+<p>On the <strong>Deals</strong> tab, under <strong>Stages</strong>, you can change the stages a deal moves through before it is won or lost:</p>
 <ul>
   <li>Rename a stage, or change its order by dragging it by the handle at the start of its row.</li>
   <li>Set each stage's win probability.</li>
@@ -21,6 +21,23 @@
 </ul>
 <p>Beside each stage, <strong>On the board</strong> shows it in the colour it has on the Deals board; the colour follows the stage's place in the order, so it changes as you move stages. <strong>Deals</strong> shows how many deals are in it now, which tells you before removing a stage how many deals will need to move. The count can lag a few minutes behind a change, like the Dashboard.</p>
 <p>Press <strong>Save stages</strong> to apply the changes, or <strong>Discard changes</strong> to go back to the saved stages. Deals in a removed stage move at that point, and the move is recorded on each deal's timeline. Won and Lost are listed apart, with a lock, and cannot be changed.</p>
+
+<h2 id="lists">Deal types, reasons and lead sources</h2>
+<p>The values offered in the dropdowns are yours to change. On the <strong>Deals</strong> tab: <strong>Types</strong>, <strong>Won reasons</strong> and <strong>Loss reasons</strong>. On the <strong>Leads</strong> tab: <strong>Sources</strong> and <strong>Loss reasons</strong>. Each list works the same way:</p>
+<ul>
+  <li>Rename a value by typing over it; records keep it under the new name. Drag a row by its handle to change the order of the dropdown.</li>
+  <li>Press <strong>Add …</strong> at the top right to add a value, up to 30 per list. Names must be different, ignoring capitals.</li>
+  <li>Press the bin icon to remove one. Beside each value you see how many records use it; if some do, choose the value they move to, or, except for deal types, <em>Leave empty</em>.</li>
+</ul>
+<p>Press <strong>Save</strong> to apply, or <strong>Discard changes</strong> to go back. Records move when you save, and each move is recorded on the record's timeline.</p>
+
+<h2 id="lead-statuses">Lead statuses</h2>
+<p>On the <strong>Leads</strong> tab, under <strong>Statuses</strong>, are the steps a lead goes through, up to 15. Each status is <strong>Open</strong> or <strong>Closed</strong>, chosen when you add it:</p>
+<ul>
+  <li><strong>Open</strong> statuses are the ones you work in: they count as open leads, can become stale, and new leads start in the first one. Keep at least one.</li>
+  <li><strong>Closed</strong> statuses end a lead, for example <em>Junk</em> or <em>Duplicate</em>. They appear after Converted and Lost, in grey.</li>
+</ul>
+<p><strong>Converted</strong> and <strong>Lost</strong> are fixed, with a lock: converting creates a deal and Lost asks for a reason. Rename, reorder, add and remove the others as with the lists above; leads in a removed status move to the status you choose (any but Converted).</p>
 
 <h2>Custom fields</h2>
 <p>On the <strong>Custom fields</strong> tab: fields of your own on contacts, companies, deals and leads, one record type per tab, with the number of fields on each. Press <strong>Add … field</strong> at the top right to add one to the record type shown, drag a field by its handle to reorder it, press the pencil to rename it or edit its options, and the bin to remove it; each change saves at once. See <a href="custom-fields.html">Custom fields</a>.</p>
