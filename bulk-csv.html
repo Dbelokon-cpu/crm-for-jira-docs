@@ -92,23 +92,31 @@ gtag('config', 'G-HLG2699H0J');
     </table></div>
     <p>Deleting asks you to confirm and states how many records will go. Bulk deletion cannot be undone.</p>
 
-    <h2 id="import">Import from CSV<a class="h-anchor" href="#import" aria-label="Link to this section">#</a></h2>
-    <p>Press <strong>Import CSV</strong> on Contacts, Companies, Leads, Deals, Products or Tasks.</p>
+    <h2 id="import">Import from a file<a class="h-anchor" href="#import" aria-label="Link to this section">#</a></h2>
+    <p>On Contacts, Companies, Leads, Deals or Products, open <strong>More → Import from file</strong>. A five-step wizard takes the page; <strong>Cancel</strong> brings the list back.</p>
     <ol class="steps">
-      <li>In your spreadsheet, make the <strong>first row the column names</strong>, then export or copy it as CSV text.</li>
-      <li>Paste the text into the window. It lists the column names it recognises; use those names exactly.</li>
-      <li>Press <strong>Import</strong>.</li>
+      <li><strong>Upload.</strong> Choose a <code>.csv</code> or <code>.xlsx</code> file with column names in the first row and one record per row, up to 5,000 rows.</li>
+      <li><strong>Columns.</strong> Pick the file column for each field. Columns with matching names are chosen for you, and the first values are shown beside each, so you can check. Fields left on <em>Don't import</em> stay empty. <a href="custom-fields.html">Custom fields</a> are listed too.</li>
+      <li><strong>Values.</strong> For fields with a fixed list, such as a lead's status or source or a deal's stage, match each value found in the file to one of yours. A value left unmatched gets the default.</li>
+      <li><strong>Review.</strong> See how many records will be added and choose:
+        <ul>
+          <li><strong>Duplicates</strong>: add only new records (skip an email, or for companies, deals and products a name, already in the CRM or repeated in the file), or add everything.</li>
+          <li><strong>Linked records</strong>: link rows to existing companies and contacts by name or email, and create the missing ones.</li>
+          <li><strong>Assign all records to</strong> a teammate (you, if left empty).</li>
+        </ul>
+      </li>
+      <li><strong>Import.</strong> Records are added one by one with a progress bar; keep the page open, or press <strong>Stop</strong>. At the end you see how many were added, created or skipped, and each failed row with its row number and reason.</li>
     </ol>
-    <p>Each row is checked exactly as if you had typed it into the form. A row with, say, an invalid email address is skipped and listed with the reason; the other rows are still imported. Only the name is required.</p>
+    <p>Each row is checked exactly as if you had typed it into the form. Import never changes records that already exist.</p>
     <div class="example">
-      <strong>Example: importing contacts</strong>
+      <strong>Example: importing deals</strong>
       <div class="tablewrap"><table>
-        <tr><th>Name</th><th>Title</th><th>Company</th><th>Email</th><th>Phone</th><th>Tags</th></tr>
-        <tr><td>Sarah Miller</td><td>Head of Operations</td><td>Northwind Traders</td><td>sarah@example.com</td><td>+1 555 0100</td><td>partner</td></tr>
+        <tr><th>Deal</th><th>Amount</th><th>Stage</th><th>Company</th><th>Contact email</th></tr>
+        <tr><td>Fleet tracking rollout</td><td>48000</td><td>Negotiating</td><td>Northwind Logistics</td><td>emma@example.com</td></tr>
       </table></div>
-      <p>The columns it recognises for contacts are <code>Name</code>, <code>Title</code>, <code>Company</code>, <code>Email</code>, <code>Secondary Email</code>, <code>Phone</code>, <code>LinkedIn</code>, <code>Tags</code> and <code>Jira Work Item</code>. A company is matched by name to one that already exists, so import companies first.</p>
+      <p>On the Values step, <em>Negotiating</em> is matched to your <em>Negotiation</em> stage. On Review, the deal is linked to the existing Northwind Logistics company and the contact with that email.</p>
     </div>
-    <div class="callout warn"><p><strong>Import twice and you get two copies.</strong> Import does not look for existing records, apart from refusing an email address that is already in use. Check the result, and <a href="contacts-companies.html#merging-duplicates">merge</a> any contacts or companies you have to clean up.</p></div>
+    <div class="callout"><p><strong>Tasks</strong> still use <strong>Import CSV</strong>: paste CSV text whose first row holds the column names the window lists, then press <strong>Import</strong>.</p></div>
 
     <h2 id="export-to-csv">Export to CSV<a class="h-anchor" href="#export-to-csv" aria-label="Link to this section">#</a></h2>
     <p>Press <strong>Export CSV</strong> on a list. A window shows the data as text: select all (Ctrl+A or Cmd+A), copy, and paste it into a spreadsheet or a file ending in <code>.csv</code>. The export follows your current filters. If rows are selected, you can export just those. <a href="custom-fields.html">Custom fields</a> appear as extra columns.</p>
@@ -122,7 +130,7 @@ gtag('config', 'G-HLG2699H0J');
   <nav class="toc-right" aria-label="On this page">
     <p>On this page</p>
     <a href="#bulk-actions">Bulk actions</a>
-    <a href="#import">Import from CSV</a>
+    <a href="#import">Import from a file</a>
     <a href="#export-to-csv">Export to CSV</a>
   </nav>
 </div>
