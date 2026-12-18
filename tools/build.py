@@ -55,6 +55,11 @@ TEMPLATE = """<!doctype html>
 <title>{page_title}</title>
 <meta name="description" content="{desc}">
 <link rel="canonical" href="{canonical}">
+<meta property="og:image" content="{social}">
+<meta property="og:image:alt" content="CRM for Jira: a deal pipeline board with New, Discovery, Negotiation and Proposal columns, each deal showing amount, close date and win probability">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="{social}">
+<meta name="twitter:image:alt" content="CRM for Jira: a deal pipeline board with New, Discovery, Negotiation and Proposal columns, each deal showing amount, close date and win probability">
 {head_extra}<script async src="https://www.googletagmanager.com/gtag/js?id=G-HLG2699H0J"></script>
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -180,6 +185,7 @@ def structured_data(desc):
         "applicationCategory": "BusinessApplication",
         "operatingSystem": "Jira Cloud (Atlassian Forge)",
         "url": LISTING_URL or BASE_URL,
+        "image": BASE_URL + "assets/social.png",
         "publisher": {"@type": "Organization", "name": "Vudia", "email": "info@vudia.site"},
     }
     return '<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False) + "</script>\n"
@@ -243,7 +249,7 @@ def main():
             desc=html.escape(meta["desc"], quote=True), logo=LOGO, nav=nav_html(slug), crumb=crumb,
             title=html.escape(title), body="\n".join("    " + l if l.strip() else l for l in body.split("\n")),
             pagenav=pagenav(slug), toc=toc_for(body),
-            canonical=BASE_URL + ("" if slug == "index" else f"{slug}.html"),
+            social=BASE_URL + "assets/social.png", canonical=BASE_URL + ("" if slug == "index" else f"{slug}.html"),
             head_extra=structured_data(meta["desc"]) if slug == "index" else "",
         )
         (ROOT / f"{slug}.html").write_text(page, encoding="utf-8")
@@ -269,7 +275,7 @@ def main():
         page_title=f"Page not found · {SITE} documentation", desc="This page does not exist.", logo=LOGO,
         nav=nav_html(""), crumb="Documentation", title="Page not found",
         body='    <p>That page does not exist or has moved. Try the <a href="index.html">overview</a> or search the docs.</p>',
-        pagenav="", toc="", canonical=BASE_URL + "404.html", head_extra="")
+        pagenav="", toc="", social=BASE_URL + "assets/social.png", canonical=BASE_URL + "404.html", head_extra="")
     (ROOT / "404.html").write_text(page404, encoding="utf-8")
 
     (ROOT / "assets").mkdir(exist_ok=True)
