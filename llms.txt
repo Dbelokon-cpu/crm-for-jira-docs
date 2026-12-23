@@ -1,8 +1,8 @@
-# CRM for Jira by Vudia
+# CRM
 
 > A CRM inside Jira: leads, deals, contacts, companies, products and tasks in one place, linked to the Jira work items that deliver them, so you always know what is closing next and where sales stand.
 
-CRM for Jira by Vudia is a Jira Cloud app by Vudia, built on Atlassian Forge.
+CRM is a Jira Cloud app by Vudia, built on Atlassian Forge.
 Atlassian Marketplace listing: https://marketplace.atlassian.com/apps/3433374711/crm
 Support: info@vudia.site
 

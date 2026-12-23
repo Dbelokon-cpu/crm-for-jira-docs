@@ -25,7 +25,7 @@ SITE = "CRM"
 # can find and describe the app correctly.
 BASE_URL = "https://" + (ROOT / "CNAME").read_text(encoding="utf-8").strip() + "/"
 LISTING_URL = 'https://marketplace.atlassian.com/apps/3433374711/crm'
-APP_FULL_NAME = 'CRM for Jira by Vudia'
+APP_FULL_NAME = 'CRM'
 
 NAV = [
     ("Start", [("index", "Overview"), ("quick-start", "Quick start")]),
