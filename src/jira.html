@@ -23,10 +23,22 @@
 <p>Links and unlinks are recorded on the record's timeline.</p>
 
 <h2>Searching work items by CRM data</h2>
-<p>Linked work items carry four read-only fields that JQL, filters and boards can use. See <a href="jql.html">Finding work items with JQL</a>.</p>
+<p>Linked work items carry five read-only fields that JQL, filters and boards can use. See <a href="jql.html">Finding work items with JQL</a>.</p>
 
 <h2 id="my-crm-follow-ups-gadget">My CRM follow-ups gadget</h2>
 <p>Add the <strong>My CRM follow-ups</strong> gadget to a Jira dashboard: <strong>Edit</strong> the dashboard, then <strong>Add gadget</strong>. It lists your open CRM tasks and the next steps of the deals you own that are overdue, due today or due in the next 7 days. Click one to open it in the CRM, or press <strong>Done</strong> to complete a task. Each person sees their own.</p>
+
+<h2 id="dashboard-gadgets">Sales figure gadgets</h2>
+<p>Five more gadgets put CRM numbers on a Jira dashboard next to your Jira ones. Search for <em>CRM</em> in <strong>Add gadget</strong>:</p>
+<div class="tablewrap"><table>
+  <tr><th>Gadget</th><th>Shows</th></tr>
+  <tr><td>CRM sales figures</td><td>Open and weighted pipeline, revenue won, win rate, average won deal and new leads for a period</td></tr>
+  <tr><td>CRM deals by stage</td><td>Open deals and their value in each stage</td></tr>
+  <tr><td>CRM forecast by close month</td><td>Open deals by the month they should close, weighted by win probability</td></tr>
+  <tr><td>CRM deals by owner</td><td>Each owner's open deals, pipeline value and revenue won in a period</td></tr>
+  <tr><td>CRM won deals by month</td><td>Revenue won in each of the last months</td></tr>
+</table></div>
+<p>When you add one, it asks which pipeline to cover (if you have more than one), whose deals (everyone's, or <em>Me</em>: each viewer sees their own) and the period or number of months; press <strong>Save</strong>. The figures come from the same summary as the <a href="dashboard.html#how-fresh-the-figures-are">Dashboard</a>, and people see them only if their CRM role includes Dashboard and reports. <strong>Open the CRM</strong> at the bottom goes to the app's Dashboard.</p>
 
 <h2 id="sharing-records">Sharing records</h2>
 <p>Every record card has its own web address. When you open a card, the address in your browser changes to point at it, and changes back when you close it. Copy it from the address bar and paste it into a Jira comment, an email or a chat message; whoever opens it (and has access to the app) lands directly on the same record.</p>

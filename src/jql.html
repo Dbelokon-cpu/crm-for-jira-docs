@@ -1,17 +1,19 @@
 <!--meta {"title": "Finding work items with JQL", "desc": "Search Jira work items by deal stage, owner, lead status or company, and use the results in filters and boards."} -->
-<h2>The four fields</h2>
-<p>Every work item linked to a CRM record carries four read-only fields. They follow the record as it changes, and you can use them in JQL, filters and boards, and add them as list columns.</p>
+<h2>The five fields</h2>
+<p>Every work item linked to a CRM record carries five read-only fields. They follow the record as it changes, and you can use them in JQL, filters and boards, and add them as list columns.</p>
 <div class="tablewrap"><table>
   <tr><th>Field</th><th>You can search by</th></tr>
-  <tr><td>CRM Deals</td><td>Name, Stage, Amount, CloseDate, Company, Owner</td></tr>
+  <tr><td>CRM Deals</td><td>Name, Stage, Pipeline, Amount, CloseDate, Company, Owner</td></tr>
   <tr><td>CRM Leads</td><td>Name, Status, Rating, Source, Company, Assignee</td></tr>
   <tr><td>CRM Contacts</td><td>Name, Title, Company, Owner</td></tr>
   <tr><td>CRM Companies</td><td>Name, Industry, Country, Owner</td></tr>
+  <tr><td>CRM Products</td><td>Name, SKU, Category, Price</td></tr>
 </table></div>
 
 <h2>Examples</h2>
 <pre><code>"CRM Deals.Stage" = "Negotiation"
 "CRM Deals.Owner" = currentUser()
+"CRM Deals.Pipeline" = "Partners"
 "CRM Leads.Status" = "Qualified" AND status != Done
 "CRM Deals" is not EMPTY</code></pre>
 

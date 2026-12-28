@@ -85,19 +85,21 @@ gtag('config', 'G-HLG2699H0J');
     <div class="crumb"><a href="index.html">Docs</a> / Guides</div>
     <h1>Finding work items with JQL</h1>
     <p class="subtitle">Search Jira work items by deal stage, owner, lead status or company, and use the results in filters and boards.</p>
-    <h2 id="the-four-fields">The four fields<a class="h-anchor" href="#the-four-fields" aria-label="Link to this section">#</a></h2>
-    <p>Every work item linked to a CRM record carries four read-only fields. They follow the record as it changes, and you can use them in JQL, filters and boards, and add them as list columns.</p>
+    <h2 id="the-five-fields">The five fields<a class="h-anchor" href="#the-five-fields" aria-label="Link to this section">#</a></h2>
+    <p>Every work item linked to a CRM record carries five read-only fields. They follow the record as it changes, and you can use them in JQL, filters and boards, and add them as list columns.</p>
     <div class="tablewrap"><table>
       <tr><th>Field</th><th>You can search by</th></tr>
-      <tr><td>CRM Deals</td><td>Name, Stage, Amount, CloseDate, Company, Owner</td></tr>
+      <tr><td>CRM Deals</td><td>Name, Stage, Pipeline, Amount, CloseDate, Company, Owner</td></tr>
       <tr><td>CRM Leads</td><td>Name, Status, Rating, Source, Company, Assignee</td></tr>
       <tr><td>CRM Contacts</td><td>Name, Title, Company, Owner</td></tr>
       <tr><td>CRM Companies</td><td>Name, Industry, Country, Owner</td></tr>
+      <tr><td>CRM Products</td><td>Name, SKU, Category, Price</td></tr>
     </table></div>
 
     <h2 id="examples">Examples<a class="h-anchor" href="#examples" aria-label="Link to this section">#</a></h2>
     <pre><code>"CRM Deals.Stage" = "Negotiation"
     "CRM Deals.Owner" = currentUser()
+    "CRM Deals.Pipeline" = "Partners"
     "CRM Leads.Status" = "Qualified" AND status != Done
     "CRM Deals" is not EMPTY</code></pre>
 
@@ -114,7 +116,7 @@ gtag('config', 'G-HLG2699H0J');
 
   <nav class="toc-right" aria-label="On this page">
     <p>On this page</p>
-    <a href="#the-four-fields">The four fields</a>
+    <a href="#the-five-fields">The five fields</a>
     <a href="#examples">Examples</a>
     <a href="#showing-the-fields-on-a-work-item">Showing the fields on a work item</a>
     <a href="#who-can-read-them">Who can read them</a>

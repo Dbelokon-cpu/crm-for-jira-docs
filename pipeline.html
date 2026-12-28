@@ -90,7 +90,7 @@ gtag('config', 'G-HLG2699H0J');
     <p>A lead moves through five statuses: <em>New</em>, <em>Contacted</em>, <em>Qualified</em>, <em>Converted</em> or <em>Lost</em>. When a lead is qualified, you <a href="leads.html#converting-a-lead">convert</a> it. That creates the deal and links the two, so you can always see where a deal came from.</p>
 
     <h2 id="the-stages">The stages<a class="h-anchor" href="#the-stages" aria-label="Link to this section">#</a></h2>
-    <p>There is one pipeline. A new workspace starts with these stages, each with a default chance of winning:</p>
+    <p>A new workspace starts with one pipeline and these stages, each with a default chance of winning:</p>
     <div class="tablewrap"><table>
       <tr><th>Stage</th><th class="num">Win probability</th><th>Meaning</th></tr>
       <tr><td>New</td><td class="num">10%</td><td>Just created, not yet worked</td></tr>
@@ -100,7 +100,17 @@ gtag('config', 'G-HLG2699H0J');
       <tr><td>Won</td><td class="num">100%</td><td>Closed, the customer signed</td></tr>
       <tr><td>Lost</td><td class="num">0%</td><td>Closed, no sale</td></tr>
     </table></div>
-    <p>A Jira administrator can rename and reorder the stages before Won and Lost, change their win probabilities, add stages (up to 12) and remove them, in <a href="settings.html#deal-stages">Settings</a>. Won and Lost are always there and always last.</p>
+    <p>A Jira administrator can rename and reorder the stages before Won and Lost, change their win probabilities, add stages (up to 12) and remove them, in <a href="settings.html#deal-stages">Settings</a>, for each pipeline. Won and Lost are always there and always last.</p>
+
+    <h2 id="pipelines">Several pipelines<a class="h-anchor" href="#pipelines" aria-label="Link to this section">#</a></h2>
+    <p>If you sell in more than one way, for example new business, partners and renewals, a Jira administrator can add more pipelines, up to 20, in <a href="settings.html#pipelines">Settings</a>. Each pipeline has its own name and its own stages with their win probabilities; Won and Lost are shared. Every deal is in exactly one pipeline.</p>
+    <ul>
+      <li><strong>Deals</strong> shows a pipeline picker next to the search. The board shows one pipeline at a time; the table can also show <em>All pipelines</em>, with a <em>Pipeline</em> column. The app remembers your choice, for you alone.</li>
+      <li><strong>Create deal</strong> and <strong>Convert to deal</strong> ask which pipeline.</li>
+      <li>To move a deal to another pipeline, change <strong>Pipeline</strong> in its details. An open deal goes to the first stage of the new pipeline; a won or lost deal stays won or lost.</li>
+      <li>The <a href="dashboard.html">Dashboard</a>, the deal <a href="reports.html">reports</a> and the <a href="jira.html#dashboard-gadgets">dashboard gadgets</a> can be narrowed to one pipeline.</li>
+    </ul>
+    <p>A site with one pipeline sees none of this: no picker and no extra field.</p>
 
     <h2 id="weighted-pipeline">Weighted pipeline<a class="h-anchor" href="#weighted-pipeline" aria-label="Link to this section">#</a></h2>
     <p>A raw pipeline total treats a brand new deal and a nearly signed one as equal. <strong>Weighted pipeline</strong> multiplies each open deal's amount by its probability, so it is a more realistic forecast.</p>
@@ -135,6 +145,7 @@ gtag('config', 'G-HLG2699H0J');
     <p>On this page</p>
     <a href="#from-lead-to-deal">From lead to deal</a>
     <a href="#the-stages">The stages</a>
+    <a href="#pipelines">Several pipelines</a>
     <a href="#weighted-pipeline">Weighted pipeline</a>
     <a href="#won-and-lost-and-why">Won and lost, and why</a>
     <a href="#stale-deals">Stale deals</a>
